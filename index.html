@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Paradise | Luxury Hong Kong Resort</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Pet <span>PARADISE</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active" data-target="home">Home</a></li>
+            <li><a href="#" data-target="services">Services</a></li>
+            <li><a href="#" data-target="about">About Us</a></li>
+            <li><a href="#" data-target="contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="btn-signup">Sign Up</button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section id="home" class="page active">
+            <header class="hero">
+                <video autoplay muted loop playsinline class="hero-video">
+                    <source src="dog in air.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay">
+                    <h1>Luxury Dog Care in the Heart of Nature.</h1>
+                    <button class="btn-primary" onclick="navigateTo('services')">View Packages</button>
+                </div>
+            </header>
+
+            <section class="content-wrap">
+                <h2 class="title">Facility Highlights</h2>
+                <div class="grid-layout">
+                    <div class="grid-card">
+                        <img src="images/b.jpg" alt="Tai Mo Shan">
+                        <div class="glass-overlay">
+                            <h3>Tai Mo Shan Highlands</h3>
+                            <p>Our flagship elevated retreat at 900m above sea level with fresh mountain air and open tracks.</p>
+                        </div>
+                    </div>
+                    <div class="grid-card">
+                        <img src="images/walk park.jpg" alt="Pat Sin Leng">
+                        <div class="glass-overlay">
+                            <h3>Pat Sin Leng Sanctuary</h3>
+                            <p>Forest-canopy play zones and sensory gardens designed for stress-free socialization.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="feedback-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <p>"The $550 Premium suite is worth every penny for the 24/7 live feed!"</p>
+                        <span>- Kevin W.</span>
+                    </div>
+                    <div class="carousel-slide">
+                        <p>"My dog came back more relaxed than when I dropped him off."</p>
+                        <span>- Mrs. Cheng</span>
+                    </div>
+                    <div class="carousel-slide">
+                        <p>"Finally, a service in HK that understands high-energy breeds."</p>
+                        <span>- Marcus T.</span>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="services" class="page">
+            <section class="content-wrap">
+                <h2 class="title">Exclusive Resort Packages</h2>
+                <div class="package-grid">
+                    <div class="package-card">
+                        <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=800');"></div>
+                        <div class="package-info">
+                            <h3>Classic Haven</h3>
+                            <p>Refined comfort for social guests.</p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Climate-controlled suite</li>
+                                <li><i class="fas fa-check"></i> 2 Group play sessions daily</li>
+                                <li><i class="fas fa-check"></i> Premium organic meals</li>
+                            </ul>
+                            <div class="price">$300<span>/night</span></div>
+                            <button class="btn-buy" onclick="navigateTo('contact')">Reserve</button>
+                        </div>
+                    </div>
+
+                    <div class="package-card premium-featured">
+                        <div class="badge-top-rated">Top Rated</div>
+                        <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1541599540903-216a46ca1df0?auto=format&fit=crop&q=80&w=800');"></div>
+                        <div class="package-info">
+                            <h3>Elite Premium</h3>
+                            <p>Unrivaled luxury and individual care.</p>
+                            <ul>
+                                <li><i class="fas fa-star"></i> Large private garden suite</li>
+                                <li><i class="fas fa-star"></i> 4 One-on-one sessions</li>
+                                <li><i class="fas fa-star"></i> 24/7 HD Webcam access</li>
+                            </ul>
+                            <div class="price">$550<span>/night</span></div>
+                            <button class="btn-primary" onclick="navigateTo('contact')">Reserve Elite</button>
+                        </div>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&q=80&w=800');"></div>
+                        <div class="package-info">
+                            <h3>Adventure Daycare</h3>
+                            <p>Nature excursions for busy days.</p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Full trail hiking excursion</li>
+                                <li><i class="fas fa-check"></i> Hydrotherapy pool access</li>
+                                <li><i class="fas fa-check"></i> Grooming & bath included</li>
+                            </ul>
+                            <div class="price">$220<span>/day</span></div>
+                            <button class="btn-buy" onclick="navigateTo('contact')">Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-testimonials">
+                    <h3 class="title">Guest Experiences</h3>
+                    <div class="testimonial-mini">
+                        <p>"The Elite suite webcam gave me such peace of mind while away." - <strong>Marcus T.</strong></p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="about" class="page">
+            <section class="content-wrap">
+                <div class="story-box">
+                    <h2 class="title">Our Story & Values</h2>
+                    <p>Since 2018, we have redefined pet boarding in Hong Kong. We believe in transparency, nature-led play, and uncompromising safety.</p>
+                </div>
+                <h2 class="title" style="margin-top:4rem;">Meet the Specialists</h2>
+                <div class="staff-grid">
+                    <div class="staff-card"><div class="staff-img" style="background-image: url('https://images.unsplash.com/photo-1559839734-2b71ef197ec2?auto=format&fit=crop&q=80&w=300');"></div><h4>Dr. Wong</h4><p>Veterinary Director</p></div>
+                    <div class="staff-card"><div class="staff-img" style="background-image: url('https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=300');"></div><h4>Adrian L.</h4><p>Resort Manager</p></div>
+                    <div class="staff-card"><div class="staff-img" style="background-image: url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=300');"></div><h4>Sajah K.</h4><p>Head of Training</p></div>
+                    <div class="staff-card"><div class="staff-img" style="background-image: url('https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=300');"></div><h4>Bella T.</h4><p>Wellness Lead</p></div>
+                </div>
+            </section>
+        </section>
+
+        <section id="contact" class="page">
+            <section class="content-wrap">
+                <h2 class="title">Make a Reservation</h2>
+                <div class="contact-grid-modern">
+                    <div class="contact-info-panel">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Tai Mo Shan Highlands, Hong Kong</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Concierge</h4>
+                                <p>+852 2345 6789</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Inquiries</h4>
+                                <p>reservations@petparadise.hk</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form-luxury">
+                        <div class="form-row">
+                            <input type="text" placeholder="Owner Name" required>
+                            <input type="text" placeholder="Pet Name" required>
+                        </div>
+                        <input type="email" placeholder="Email Address" required>
+                        <textarea placeholder="Special Requirements (Dietary, Medical, etc.)" rows="5"></textarea>
+                        <button type="submit" class="btn-signup">Request Booking</button>
+                    </form>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer-clean">
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2026 Pet Paradise Luxury Resort. All Rights Reserved.</p>
+            <p class="contact-snippet">+852 2345 6789 | reservations@petparadise.hk</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
